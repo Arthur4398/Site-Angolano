@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+:root{
+   --verde-escuro: #14424b;
+   --verde: #2f9364;
+   --laranja: #ff7c37;
+   --degrade-bnt: linear-gradient( #fe9611, #ff5c00 ); /*Cor gradiente*/
+   --color-p: #a1a1a1;
+   --color-p2: #868585;
+}
+
+.background-verde{
+    background: var(--verde-escuro);
+}
+
+/*Classes reutilizaveis*/
+.container{
+    max-width: 1440px;
+    padding: 0 5%;
+    margin:0 auto;
+    border:none;
+    
+    
+}
+.btn-gradiente{
+    padding: 10px 25px;
+    color: white;
+    cursor:pointer;
+    background-image: var(--degrade-bnt);
+}   
+
+/*Classes do site*/
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.logo a{
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+   
+}
+
+.ul{
+    display: flex;
+    align-items:center;
+    position: fixed;
+    background: red;
+}
+
+.ul li{
+    margin: 0 30px;
+    font-size: 15px;
+}
+
+.ul li a{
+    color: white;
+}
+/*Main*/
+main .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.main-text{
+    width: 50%;
+    color: white;
+}
+
+.main-text h1{
+    font-size: 4.5rem;
+}
+
+.main-text div{
+    display:flex;
+    align-items: center;
+}
+
+.main-img{
+    width: 50%;
+}
+
+.main-img img{
+    width: 100%;
+}
+
+/*Menu ícon*/
+.menu-icon{
+    display: none;
+}
+
+/*Responsivo*/
+@media(max-width:960px){
+    .menu-icon{display: block;}
+    .ul{
+        position: fixed;
+        left:100%;
+    }
+}
+    
+
